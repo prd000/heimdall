@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Heimdall | The Celestial Sentinel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #0a0e14;
+            color: #f1f3fc;
+            overflow: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(21, 26, 33, 0.6);
+            backdrop-filter: blur(24px);
+        }
+        .aurora-glow {
+            background: radial-gradient(circle at 50% 50%, rgba(61, 232, 176, 0.05) 0%, transparent 70%);
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(114, 117, 125, 0.2);
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#003f2c",
+                        "error-dim": "#d7383b",
+                        "on-primary-fixed": "#004934",
+                        "secondary-dim": "#ad8cf3",
+                        "inverse-on-surface": "#51555c",
+                        "tertiary-fixed": "#00d9ff",
+                        "surface-dim": "#0a0e14",
+                        "on-surface-variant": "#a8abb3",
+                        "primary": "#3de8b0",
+                        "secondary": "#b594fc",
+                        "primary-container": "#08d29b",
+                        "error": "#ff716c",
+                        "secondary-fixed": "#dcc9ff",
+                        "surface-container": "#151a21",
+                        "on-error-container": "#ffa8a3",
+                        "primary-dim": "#3de8b0",
+                        "tertiary-container": "#00d9ff",
+                        "outline": "#72757d",
+                        "on-secondary": "#330773",
+                        "error-container": "#9f0519",
+                        "outline-variant": "#44484f",
+                        "surface-bright": "#262c36",
+                        "surface": "#0a0e14",
+                        "background": "#0a0e14",
+                        "surface-container-lowest": "#000000",
+                        "on-secondary-fixed-variant": "#5d3d9e",
+                        "inverse-primary": "#006d4f",
+                        "on-error": "#490006",
+                        "surface-container-high": "#1b2028",
+                        "on-background": "#f1f3fc",
+                        "inverse-surface": "#f8f9ff",
+                        "on-primary-fixed-variant": "#00694c",
+                        "tertiary": "#7ae2ff",
+                        "on-surface": "#f1f3fc",
+                        "tertiary-fixed-dim": "#00caee",
+                        "surface-variant": "#20262f",
+                        "secondary-container": "#533294",
+                        "on-tertiary": "#005160",
+                        "surface-tint": "#3de8b0",
+                        "tertiary-dim": "#00caee",
+                        "surface-container-highest": "#20262f",
+                        "secondary-fixed-dim": "#d0b8ff",
+                        "primary-fixed": "#3de8b0",
+                        "on-tertiary-fixed-variant": "#005160",
+                        "on-secondary-fixed": "#401c80",
+                        "on-tertiary-container": "#004755",
+                        "on-secondary-container": "#dac7ff",
+                        "primary-fixed-dim": "#3de8b0",
+                        "on-primary": "#005e43",
+                        "surface-container-low": "#0f141a",
+                        "on-tertiary-fixed": "#00313b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "2px",
+                        "xl": "4px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Space Grotesk"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary/30 h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0a0e14]/60 backdrop-blur-xl shadow-[0_0_20px_rgba(61,232,176,0.05)] h-16 flex justify-between items-center px-8 border-b border-outline-variant/10">
+<div class="flex items-center w-1/4">
+<div class="text-2xl font-bold tracking-tighter text-[#3de8b0] uppercase">Heimdall</div>
+</div>
+<nav class="hidden md:flex flex-1 justify-center gap-12 items-center h-full">
+<a class="font-['Space_Grotesk'] tracking-[0.2em] uppercase text-xs font-bold text-[#3de8b0] border-b-2 border-[#3de8b0] h-full flex items-center transition-all px-2" href="#">Chat</a>
+<a class="font-['Space_Grotesk'] tracking-[0.2em] uppercase text-xs font-bold text-[#f1f3fc]/60 hover:text-[#f1f3fc] transition-colors h-full flex items-center px-2" href="#">Coding</a>
+</nav>
+<div class="flex items-center justify-end gap-4 w-1/4">
+<div class="relative group">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors p-2 rounded-xl">account_circle</button>
+</div>
+</div>
+<div class="bg-gradient-to-r from-[#3de8b0]/20 to-[#b594fc]/20 h-[1px] w-full absolute bottom-0 left-0"></div>
+</header>
+<div class="flex flex-1 pt-16 h-full overflow-hidden">
+<!-- SideNavBar -->
+<aside class="h-full w-64 border-r border-[#f1f3fc]/10 bg-[#0a0e14] flex flex-col pt-8 pb-6 px-4 shrink-0 overflow-y-auto">
+<div class="mb-8 px-2">
+<h3 class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-on-surface-variant/60 mb-6">Session History</h3>
+<div class="flex flex-col gap-1">
+<button class="flex items-center gap-3 p-3 rounded-lg text-[#3de8b0] font-bold bg-[#1b2028] transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span class="text-[11px] uppercase tracking-wider truncate">Project Alpha Discussion</span>
+</button>
+<button class="flex items-center gap-3 p-3 rounded-lg text-[#f1f3fc]/70 hover:bg-[#1b2028] transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span class="text-[11px] uppercase tracking-wider truncate">React Component Refactor</span>
+</button>
+<button class="flex items-center gap-3 p-3 rounded-lg text-[#f1f3fc]/70 hover:bg-[#1b2028] transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span class="text-[11px] uppercase tracking-wider truncate">Database Schema Design</span>
+</button>
+</div>
+</div>
+<div class="mt-auto space-y-2 px-2 border-t border-outline-variant/10 pt-4">
+<button class="w-full flex items-center gap-3 p-2.5 text-[#f1f3fc]/70 hover:text-[#3de8b0] transition-colors cursor-pointer font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase font-bold">
+<span class="material-symbols-outlined text-[20px]">toll</span>
+<span>Tokens</span>
+</button>
+<button class="w-full flex items-center gap-3 p-2.5 text-[#f1f3fc]/70 hover:text-[#3de8b0] transition-colors cursor-pointer font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase font-bold">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span>Settings</span>
+</button>
+<button class="w-full flex items-center gap-3 p-2.5 text-[#f1f3fc]/70 hover:text-[#3de8b0] transition-colors cursor-pointer font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase font-bold">
+<span class="material-symbols-outlined text-[20px]">hub</span>
+<span>MCP Status</span>
+</button>
+<button class="w-full flex items-center gap-3 p-2.5 text-[#f1f3fc]/70 hover:text-[#3de8b0] transition-colors cursor-pointer font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase font-bold">
+<span class="material-symbols-outlined text-[20px]">help</span>
+<span>Help</span>
+</button>
+</div>
+</aside>
+<!-- Main Content (Chat Area) -->
+<main class="flex-1 flex flex-col aurora-glow relative overflow-hidden">
+<!-- Background Decoration -->
+<div class="absolute -top-[20%] -right-[10%] w-[500px] h-[500px] bg-primary/5 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute -bottom-[10%] -left-[5%] w-[400px] h-[400px] bg-secondary/5 rounded-full blur-[100px] pointer-events-none"></div>
+<!-- Messages Container -->
+<section class="flex-1 overflow-y-auto px-6 py-8 space-y-12 max-w-4xl mx-auto w-full relative z-10">
+<!-- Assistant Message -->
+<div class="flex flex-col gap-4 items-start">
+<div class="flex items-center gap-3 mb-1">
+<div class="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-[18px]" data-weight="fill">shield_with_heart</span>
+</div>
+<span class="font-['Space_Grotesk'] font-bold text-[10px] tracking-[0.2em] uppercase text-primary">Heimdall</span>
+</div>
+<div class="bg-surface-container/60 backdrop-blur-md p-6 rounded-xl border border-outline-variant/10 max-w-[90%] shadow-2xl">
+<div class="prose prose-invert prose-sm max-w-none space-y-4 text-on-surface/90">
+<p>Greetings, Traveller. I have analyzed the repository structure for <strong>Project Alpha</strong>. The current architectural bottlenecks reside in the state synchronization between the celestial bridge and the mortal realms.</p>
+<div class="bg-surface-container-lowest p-4 rounded font-mono text-[13px] border border-outline-variant/20">
+<span class="text-secondary">const</span> <span class="text-primary">bifrostSync</span> = <span class="text-tertiary">(payload)</span> =&gt; {<br/>
+                                  <span class="text-on-surface-variant">// Implementing quantum entanglement state</span><br/>
+                                  <span class="text-secondary">return</span> payload.map(shard =&gt; quantumLock(shard));<br/>
+                                };
+                            </div>
+<p>I recommend refactoring the <code>bridge-handler.ts</code> to utilize the new MCP protocol for better token efficiency. Shall we proceed with the code generation?</p>
+</div>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex flex-col gap-4 items-end">
+<div class="flex items-center gap-3 mb-1">
+<span class="font-['Space_Grotesk'] font-bold text-[10px] tracking-[0.2em] uppercase text-secondary">User</span>
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden border border-outline-variant/30">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Modern studio portrait of a young man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByeZ1qWgbJsim2ap6zzq3DR0AZnZXvcjYsNeEskSYdP1Vzv1PY8qcSTuE4PSF-BBswZ5fFdhFozks9bsvY4P50aZtrWC_SjdccZZ8XD1iWm3KnfKBTjVXhFkKGAfKXgPck9Z98WbXbkE6RjUKvqQtjIk6y1flRYkXelaAM4giE3UrRBvr7_6naZOpcmocm7MeKBArvEYYie93xVMjU1zj0txaPW5921BbKbTVdWB_qsPhKsif8QdG0u7r1gqIBWO8HP85mDwT_UE8"/>
+</div>
+</div>
+<div class="bg-secondary/10 backdrop-blur-md p-6 rounded-xl border border-secondary/20 max-w-[80%] shadow-xl">
+<p class="text-on-surface/90 leading-relaxed text-sm">That looks solid. Let's focus on the Multi-Model integration first. Can we simulate how the secondary models would handle the fallback if the primary Bifrost link fails?</p>
+</div>
+</div>
+</section>
+<!-- Input Bar Section -->
+<section class="p-6 pb-10 relative z-20">
+<div class="max-w-4xl mx-auto">
+<div class="glass-panel border border-outline-variant/20 rounded-xl p-4 shadow-2xl flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">attach_file</button>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-on-surface-variant/40 text-sm font-['Space_Grotesk']" placeholder="Message Heimdall" type="text"/>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex gap-2">
+<button class="flex items-center gap-2 px-3 py-1.5 rounded bg-surface-container-high border border-outline-variant/20 hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary">layers</span>
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant group-hover:text-on-surface">Multi-Model</span>
+</button>
+<button class="flex items-center gap-2 px-3 py-1.5 rounded bg-surface-container-high border border-outline-variant/20 hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:text-primary">send_and_archive</span>
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant group-hover:text-on-surface">Multi-Send</span>
+</button>
+</div>
+<button class="bg-primary text-on-primary-container font-bold px-8 py-2.5 rounded-lg flex items-center gap-2 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_20px_rgba(61,232,176,0.3)]">
+<span class="text-[11px] uppercase tracking-[0.3em]">SEND</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+<div class="mt-8 text-center space-y-1">
+<div class="text-[10px] uppercase tracking-[0.3em] font-bold text-primary/40">POWERED BY THREE ZPMs</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Decorative Top Accent -->
+<div class="fixed top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-primary z-[60] opacity-30"></div>
+</body></html>

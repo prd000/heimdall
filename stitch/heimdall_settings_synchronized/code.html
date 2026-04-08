@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Heimdall | Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#72757d",
+                    "on-tertiary-fixed": "#00313b",
+                    "on-tertiary": "#005160",
+                    "primary-dim": "#3de8b0",
+                    "on-secondary-container": "#dac7ff",
+                    "error-container": "#9f0519",
+                    "tertiary-fixed": "#00d9ff",
+                    "error-dim": "#d7383b",
+                    "secondary": "#b594fc",
+                    "primary-container": "#08d29b",
+                    "on-primary-fixed": "#004934",
+                    "surface-container-highest": "#20262f",
+                    "tertiary-container": "#00d9ff",
+                    "surface-container": "#151a21",
+                    "primary-fixed-dim": "#3de8b0",
+                    "tertiary": "#7ae2ff",
+                    "inverse-on-surface": "#51555c",
+                    "on-primary-fixed-variant": "#00694c",
+                    "surface-bright": "#262c36",
+                    "tertiary-dim": "#00caee",
+                    "on-error-container": "#ffa8a3",
+                    "inverse-surface": "#f8f9ff",
+                    "surface-container-high": "#1b2028",
+                    "on-primary-container": "#003f2c",
+                    "on-background": "#f1f3fc",
+                    "secondary-fixed-dim": "#d0b8ff",
+                    "surface-container-lowest": "#000000",
+                    "inverse-primary": "#006d4f",
+                    "on-tertiary-container": "#004755",
+                    "on-error": "#490006",
+                    "on-secondary-fixed": "#401c80",
+                    "secondary-container": "#533294",
+                    "surface": "#0a0e14",
+                    "tertiary-fixed-dim": "#00caee",
+                    "surface-variant": "#20262f",
+                    "secondary-fixed": "#dcc9ff",
+                    "outline-variant": "#44484f",
+                    "on-primary": "#005e43",
+                    "surface-dim": "#0a0e14",
+                    "primary-fixed": "#3de8b0",
+                    "primary": "#3de8b0",
+                    "error": "#ff716c",
+                    "background": "#0a0e14",
+                    "on-surface-variant": "#a8abb3",
+                    "on-secondary": "#330773",
+                    "on-surface": "#f1f3fc",
+                    "on-secondary-fixed-variant": "#5d3d9e",
+                    "secondary-dim": "#ad8cf3",
+                    "on-tertiary-fixed-variant": "#005160",
+                    "surface-container-low": "#0f141a",
+                    "surface-tint": "#3de8b0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Space Grotesk"],
+                    "label": ["Space Grotesk"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body {
+            background-color: #0a0e14;
+            color: #f1f3fc;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .aurora-blur {
+            filter: blur(120px);
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+<!-- Aurora Background Accents -->
+<div class="fixed inset-0 overflow-hidden -z-10">
+<div class="aurora-blur absolute -top-24 -left-24 w-[500px] h-[500px] bg-primary/5 rounded-full"></div>
+<div class="aurora-blur absolute top-1/2 -right-48 w-[600px] h-[600px] bg-secondary/5 rounded-full"></div>
+</div>
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-[#0a0e14]/60 backdrop-blur-xl shadow-[0_0_20px_rgba(61,232,176,0.06)]">
+<div class="grid grid-cols-3 items-center px-8 h-16 w-full">
+<div class="text-xl font-bold tracking-tighter text-[#3de8b0]">Heimdall</div>
+<nav class="hidden md:flex items-center justify-center gap-8 font-['Space_Grotesk'] tracking-wide uppercase text-sm">
+<a class="text-[#f1f3fc]/70 hover:text-[#f1f3fc] transition-colors" href="#">Chat</a>
+<a class="text-[#f1f3fc]/70 hover:text-[#f1f3fc] transition-colors" href="#">Coding</a>
+</nav>
+<div class="flex items-center justify-end gap-4">
+<button class="material-symbols-outlined text-[#3de8b0] hover:bg-[#f1f3fc]/5 p-2 rounded-lg transition-all active:scale-95 duration-200" data-icon="account_circle">account_circle</button>
+</div>
+</div>
+<div class="bg-gradient-to-r from-[#3de8b0]/30 to-[#b594fc]/30 h-[1px] w-full absolute bottom-0"></div>
+</header>
+<!-- Side Navigation Bar -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-[#151a21]/80 backdrop-blur-2xl border-r border-[#f1f3fc]/10 flex flex-col py-20 px-4 justify-between hidden md:flex">
+<div class="space-y-8">
+<div class="px-2">
+<div class="text-lg font-semibold text-[#b594fc]">Heimdall</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest mt-1">Celestial Sentinel</div>
+</div>
+<nav class="space-y-1 font-['Space_Grotesk'] text-sm tracking-tight">
+<a class="flex items-center gap-3 px-3 py-2 text-[#f1f3fc]/60 hover:text-[#f1f3fc] hover:bg-[#1b2028] transition-colors duration-300" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="history">history</span>
+<span>Session History</span>
+</a>
+</nav>
+</div>
+<nav class="space-y-1 font-['Space_Grotesk'] text-sm tracking-tight">
+<a class="flex items-center gap-3 px-3 py-2 bg-[#3de8b0]/10 text-[#3de8b0] rounded-lg transition-colors duration-300" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#f1f3fc]/60 hover:text-[#f1f3fc] hover:bg-[#1b2028] transition-colors duration-300" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="generating_tokens">generating_tokens</span>
+<span>Tokens</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#f1f3fc]/60 hover:text-[#f1f3fc] hover:bg-[#1b2028] transition-colors duration-300" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="hub">hub</span>
+<span>MCP Status</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-[#f1f3fc]/60 hover:text-[#f1f3fc] hover:bg-[#1b2028] transition-colors duration-300" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="help_outline">help_outline</span>
+<span>Help</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:pl-64 pt-24 pb-12 px-6 md:px-12">
+<div class="max-w-5xl mx-auto">
+<!-- Page Header -->
+<div class="mb-12">
+<span class="text-secondary text-xs font-bold tracking-[0.2em] uppercase">Control Center</span>
+<h1 class="text-5xl font-bold tracking-tight mt-2 mb-4">Protocol Configuration</h1>
+<p class="text-on-surface-variant max-w-2xl leading-relaxed">
+                    Adjust the core parameters of the Heimdall interface. These global settings override individual session defaults and dictate the celestial logic of the bridge.
+                </p>
+</div>
+<!-- Bento Grid Layout for Settings -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- API Configuration Section -->
+<section class="lg:col-span-7 space-y-6">
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-2xl">
+<div class="px-8 py-6 bg-surface-container-highest border-b border-outline-variant/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="key">key</span>
+<h2 class="text-xl font-medium">Neural Pathways</h2>
+</div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest mt-1">API Key Management</p>
+</div>
+<div class="p-8 space-y-8">
+<div class="space-y-4">
+<label class="block text-xs font-bold uppercase tracking-widest text-on-surface-variant">OpenRouter API Key</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary py-3 px-4 text-sm font-mono tracking-widest rounded transition-all" type="password" value="sk-or-v1-••••••••••••••••••••••••"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="visibility">visibility</span>
+</button>
+</div>
+<p class="text-[10px] text-on-surface-variant/60 uppercase tracking-tighter">Enter your OpenRouter key to access unified celestial intelligence models.</p>
+</div>
+</div>
+</div>
+<!-- Model Shortlist -->
+<div class="bg-surface-container-low rounded-xl p-8 border-t border-primary/20">
+<div class="flex justify-between items-end mb-6">
+<div>
+<h3 class="text-lg font-medium">Model Shortlist</h3>
+<p class="text-sm text-on-surface-variant">Toggle models available in the quick-switcher.</p>
+</div>
+<button class="text-primary text-xs font-bold uppercase tracking-widest hover:underline transition-all">Refresh Manifest</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded border border-outline-variant/10 hover:border-primary/30 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary shadow-[0_0_10px_rgba(61,232,176,0.5)]"></div>
+<span class="text-sm font-medium">GPT-4 Omni</span>
+</div>
+<input checked="" class="rounded bg-surface-container-high border-none text-primary focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded border border-outline-variant/10 hover:border-primary/30 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-sm font-medium">Claude 3.5 Sonnet</span>
+</div>
+<input checked="" class="rounded bg-surface-container-high border-none text-primary focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded border border-outline-variant/10 hover:border-primary/30 transition-colors opacity-50">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-outline"></div>
+<span class="text-sm font-medium">Llama 3 70B</span>
+</div>
+<input class="rounded bg-surface-container-high border-none text-primary focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded border border-outline-variant/10 hover:border-primary/30 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="text-sm font-medium">Gemini Pro 1.5</span>
+</div>
+<input checked="" class="rounded bg-surface-container-high border-none text-primary focus:ring-0 focus:ring-offset-0" type="checkbox"/>
+</div>
+</div>
+</div>
+</section>
+<!-- System Prompt Section -->
+<aside class="lg:col-span-5">
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-2xl flex flex-col h-full">
+<div class="px-8 py-6 bg-surface-container-highest border-b border-outline-variant/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="auto_awesome">auto_awesome</span>
+<h2 class="text-xl font-medium">The Prime Directive</h2>
+</div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest mt-1">Global System Prompt</p>
+</div>
+<div class="p-8 flex-grow">
+<textarea class="w-full h-[400px] bg-surface-container-lowest border-none focus:ring-1 focus:ring-secondary p-6 text-sm leading-relaxed rounded resize-none font-body" spellcheck="false">You are Heimdall, the Celestial Sentinel of the Bifrost Protocol. 
+
+Your purpose is to facilitate seamless transition between complex information realms. 
+
+GUIDELINES:
+1. Maintain high-end editorial tone.
+2. Use precise technical terminology.
+3. Prioritize architectural clarity over conversational fluff.
+4. If asked about the void, respond with silence or cosmic data points.</textarea>
+<div class="mt-4 flex justify-between items-center">
+<span class="text-[10px] text-on-surface-variant uppercase tracking-widest">Tokens: 142 / 4096</span>
+<button class="flex items-center gap-2 text-secondary hover:text-on-secondary-container transition-colors">
+<span class="material-symbols-outlined text-base" data-icon="history_edu">history_edu</span>
+<span class="text-xs font-bold uppercase tracking-widest">Load Template</span>
+</button>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Global Footer Actions -->
+<div class="mt-12 pt-8 flex justify-between items-center">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="cloud_done">cloud_done</span>
+<span class="text-xs uppercase tracking-widest">All protocols synced to cloud vault</span>
+</div>
+<div class="text-[10px] text-on-surface-variant/40 uppercase tracking-[0.2em] font-bold">Powered by Three ZPMs</div>
+</div>
+<div class="flex gap-4">
+<button class="px-8 py-3 text-sm font-bold uppercase tracking-widest text-on-surface-variant hover:text-on-surface transition-all border border-outline-variant/20 hover:border-outline-variant/50 rounded">Discard Changes</button>
+<button class="px-8 py-3 text-sm font-bold uppercase tracking-widest text-on-primary bg-gradient-to-r from-primary to-primary-container rounded shadow-[0_0_20px_rgba(61,232,176,0.2)] hover:scale-[1.02] active:scale-95 transition-all">Save Settings</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Visual Divider Decor -->
+<div class="fixed bottom-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+</body></html>

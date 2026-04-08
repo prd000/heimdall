@@ -1,0 +1,14 @@
+models:
+  coding_agent: "deepseek/deepseek-r1"
+  evaluator_agent: "google/gemma-3-27b-it"
+
+openrouter:
+  api_key_env: "OPENROUTER_API_KEY"
+
+context:
+  max_context_tokens: 128000
+
+execution:
+  max_retries: 3
+
+commands_dir: "./commands"

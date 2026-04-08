@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#003f2c",
+                        "error-dim": "#d7383b",
+                        "on-primary-fixed": "#004934",
+                        "secondary-dim": "#ad8cf3",
+                        "inverse-on-surface": "#51555c",
+                        "tertiary-fixed": "#00d9ff",
+                        "surface-dim": "#0a0e14",
+                        "on-surface-variant": "#a8abb3",
+                        "primary": "#3de8b0",
+                        "secondary": "#b594fc",
+                        "primary-container": "#08d29b",
+                        "error": "#ff716c",
+                        "secondary-fixed": "#dcc9ff",
+                        "surface-container": "#151a21",
+                        "on-error-container": "#ffa8a3",
+                        "primary-dim": "#46eeb6",
+                        "tertiary-container": "#00d9ff",
+                        "outline": "#72757d",
+                        "on-secondary": "#330773",
+                        "error-container": "#9f0519",
+                        "outline-variant": "#44484f",
+                        "surface-bright": "#262c36",
+                        "surface": "#0a0e14",
+                        "background": "#0a0e14",
+                        "surface-container-lowest": "#000000",
+                        "on-secondary-fixed-variant": "#5d3d9e",
+                        "inverse-primary": "#006d4f",
+                        "on-error": "#490006",
+                        "surface-container-high": "#1b2028",
+                        "on-background": "#f1f3fc",
+                        "inverse-surface": "#f8f9ff",
+                        "on-primary-fixed-variant": "#00694c",
+                        "tertiary": "#7ae2ff",
+                        "on-surface": "#f1f3fc",
+                        "tertiary-fixed-dim": "#00caee",
+                        "surface-variant": "#20262f",
+                        "secondary-container": "#533294",
+                        "on-tertiary": "#005160",
+                        "surface-tint": "#3de8b0",
+                        "tertiary-dim": "#00caee",
+                        "surface-container-highest": "#20262f",
+                        "secondary-fixed-dim": "#d0b8ff",
+                        "primary-fixed": "#3de8b0",
+                        "on-tertiary-fixed-variant": "#005160",
+                        "on-secondary-fixed": "#401c80",
+                        "on-tertiary-container": "#004755",
+                        "on-secondary-container": "#dac7ff",
+                        "primary-fixed-dim": "#46eeb6",
+                        "on-primary": "#005e43",
+                        "surface-container-low": "#0f141a",
+                        "on-tertiary-fixed": "#00313b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Space Grotesk"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #0a0e14;
+            color: #f1f3fc;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(21, 26, 33, 0.6);
+            backdrop-filter: blur(24px);
+        }
+        .bifrost-gradient-text {
+            background: linear-gradient(135deg, #3de8b0 0%, #b594fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col overflow-hidden">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 w-full z-50 glass-panel border-none">
+<div class="grid grid-cols-3 items-center px-8 h-16 w-full max-w-full">
+<div class="text-2xl font-bold tracking-tighter text-primary">Heimdall</div>
+<nav class="flex items-center justify-center gap-10 font-headline tracking-wide uppercase text-sm">
+<a class="text-[#f1f3fc]/60 hover:text-[#f1f3fc] transition-colors" href="#">Chat</a>
+<a class="text-primary border-b-2 border-primary pb-1" href="#">Coding</a>
+</nav>
+<div class="flex items-center justify-end gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-[#1b2028]/50 transition-all p-2 rounded-xl active:scale-95" data-icon="account_circle">account_circle</button>
+</div>
+</div>
+<!-- Gradient Separation -->
+<div class="bg-gradient-to-r from-primary/20 to-secondary/20 h-[1px] w-full absolute bottom-0"></div>
+</header>
+<main class="flex flex-1 pt-16 h-screen overflow-hidden">
+<!-- Column 1: SideNavBar (Session History) -->
+<aside class="h-full w-64 border-r border-[#f1f3fc]/10 flex flex-col pt-4 pb-6 px-4 bg-surface">
+<div class="flex-1 overflow-y-auto no-scrollbar">
+<div class="flex flex-col gap-2">
+<div class="font-headline text-[12px] tracking-[0.1em] uppercase text-primary font-bold py-2 px-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="history">history</span>
+                        Session History
+                    </div>
+<div class="flex flex-col gap-1">
+<div class="p-3 text-sm text-[#f1f3fc]/70 hover:bg-[#1b2028] cursor-pointer rounded-lg transition-colors border-l-2 border-transparent">Bifrost Engine Optimization</div>
+<div class="p-3 text-sm text-[#f1f3fc]/70 hover:bg-[#1b2028] cursor-pointer rounded-lg transition-colors border-l-2 border-transparent">Protocol Refactor v2</div>
+<div class="p-3 text-sm text-[#f1f3fc]/70 hover:bg-[#1b2028] cursor-pointer rounded-lg transition-colors border-l-2 border-transparent">Celestial Sentinel UI</div>
+<div class="p-3 text-sm text-[#f1f3fc]/70 hover:bg-[#1b2028] cursor-pointer rounded-lg transition-colors border-l-2 border-transparent">Database Migrations</div>
+</div>
+</div>
+</div>
+<!-- Footer Tabs -->
+<div class="mt-auto border-t border-[#f1f3fc]/5 pt-4 flex flex-col gap-2">
+<div class="flex items-center gap-3 p-2 text-[12px] tracking-[0.1em] uppercase text-[#f1f3fc]/70 hover:bg-[#1b2028] transition-colors cursor-pointer rounded-lg">
+<span class="material-symbols-outlined text-sm" data-icon="toll">toll</span>
+                    Tokens
+                </div>
+<div class="flex items-center gap-3 p-2 text-[12px] tracking-[0.1em] uppercase text-[#f1f3fc]/70 hover:bg-[#1b2028] transition-colors cursor-pointer rounded-lg">
+<span class="material-symbols-outlined text-sm" data-icon="settings">settings</span>
+                    Settings
+                </div>
+<div class="flex items-center gap-3 p-2 text-[12px] tracking-[0.1em] uppercase text-[#f1f3fc]/70 hover:bg-[#1b2028] transition-colors cursor-pointer rounded-lg">
+<span class="material-symbols-outlined text-sm" data-icon="hub">hub</span>
+                    MCP Status
+                </div>
+<div class="flex items-center gap-3 p-2 text-[12px] tracking-[0.1em] uppercase text-[#f1f3fc]/70 hover:bg-[#1b2028] transition-colors cursor-pointer rounded-lg">
+<span class="material-symbols-outlined text-sm" data-icon="help">help</span>
+                    Help
+                </div>
+</div>
+</aside>
+<!-- Column 2: Workspace Tree -->
+<section class="flex-[0.6] bg-surface-container-low overflow-y-auto no-scrollbar relative">
+<div class="p-8">
+<div class="mb-10">
+<h2 class="text-xs font-black tracking-[0.2em] uppercase text-secondary/60 mb-2">Project Workspace</h2>
+<h1 class="text-3xl font-bold tracking-tighter">Heimdall Core</h1>
+</div>
+<div class="flex flex-col gap-2 text-sm">
+<div class="group flex items-center gap-2 py-1 px-2 hover:bg-surface-container-high cursor-pointer rounded transition-colors">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="folder_open">folder_open</span>
+<span class="text-on-surface/80">src</span>
+</div>
+<div class="ml-4 flex flex-col gap-2">
+<div class="group flex items-center gap-2 py-1 px-2 hover:bg-surface-container-high cursor-pointer rounded transition-colors">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="folder_open">folder_open</span>
+<span class="text-on-surface/80">protocol</span>
+</div>
+<div class="ml-4 flex flex-col gap-2">
+<div class="group flex items-center justify-between py-1 px-2 bg-surface-container-highest border-l border-primary/40 rounded transition-colors">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="javascript">javascript</span>
+<span class="text-primary font-medium">heimdall_core.js</span>
+</div>
+<span class="text-[10px] uppercase tracking-widest text-primary/40">Editing</span>
+</div>
+</div>
+<div class="group flex items-center gap-2 py-1 px-2 hover:bg-surface-container-high cursor-pointer rounded transition-colors">
+<span class="material-symbols-outlined text-[#3776ab] text-sm" data-icon="code">code</span>
+<span class="text-on-surface/80">bifrost_engine.py</span>
+</div>
+<div class="group flex items-center gap-2 py-1 px-2 hover:bg-surface-container-high cursor-pointer rounded transition-colors">
+<span class="material-symbols-outlined text-on-surface/40 text-sm" data-icon="description">description</span>
+<span class="text-on-surface/60">README.md</span>
+</div>
+</div>
+<div class="group flex items-center gap-2 py-1 px-2 hover:bg-surface-container-high cursor-pointer rounded transition-colors">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="folder">folder</span>
+<span class="text-on-surface/80">tests</span>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-20 -left-20 w-80 h-80 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+</section>
+<!-- Column 3: Agent Chat Interface -->
+<section class="flex-1 bg-surface flex flex-col border-l border-[#f1f3fc]/10">
+<div class="flex-1 overflow-y-auto p-8 no-scrollbar flex flex-col gap-8">
+<!-- Agent Message -->
+<div class="flex flex-col gap-4 max-w-[90%]">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded bg-gradient-to-br from-primary to-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-lg" data-icon="token">token</span>
+</div>
+<span class="font-black text-xs uppercase tracking-[0.1em] text-primary">Heimdall Sentinel</span>
+</div>
+<div class="bg-surface-container p-6 rounded-xl border-t border-primary/10">
+<p class="text-on-surface/90 leading-relaxed">I have analyzed the Bifrost Engine logic in <span class="text-secondary font-mono">bifrost_engine.py</span>. There is a clear bottleneck in the dimensional handshake protocol. I've drafted a plan to optimize the execution flow.</p>
+</div>
+</div>
+<!-- Agentic Plan Panel -->
+<div class="bg-surface-container-high rounded-xl overflow-hidden border border-primary/20 shadow-2xl">
+<div class="bg-surface-container-highest px-6 py-4 flex items-center justify-between border-b border-outline-variant/30">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="assignment_turned_in">assignment_turned_in</span>
+<span class="font-bold tracking-tight">Agentic Plan: Bifrost Engine Optimization</span>
+</div>
+<span class="text-[10px] bg-primary/10 text-primary px-2 py-1 rounded border border-primary/30 uppercase tracking-widest">Pending Review</span>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center text-xs font-bold border border-primary/40">1</div>
+<div class="w-px h-full bg-outline-variant/30 my-1"></div>
+</div>
+<div class="pb-4">
+<p class="text-sm font-semibold">Refactor Dimensional Handshake</p>
+<p class="text-xs text-on-surface/60 mt-1">Implement asynchronous state verification to reduce latency by 40ms.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-primary/20 text-primary flex items-center justify-center text-xs font-bold border border-primary/40">2</div>
+<div class="w-px h-full bg-outline-variant/30 my-1"></div>
+</div>
+<div class="pb-4">
+<p class="text-sm font-semibold">Update Core Dependencies</p>
+<p class="text-xs text-on-surface/60 mt-1">Synchronize versioning in <span class="font-mono">requirements.txt</span> for celestial stability.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-6 h-6 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center text-xs font-bold">3</div>
+</div>
+<div class="pb-2">
+<p class="text-sm font-semibold text-on-surface/40">Deploy Celestial Patch</p>
+<p class="text-xs text-on-surface/30 mt-1">Commit changes to main and initiate bridge pulse.</p>
+</div>
+</div>
+<div class="mt-4 flex gap-3">
+<button class="flex-1 bg-gradient-to-r from-primary to-primary-container text-on-primary-container font-bold py-3 rounded text-sm hover:opacity-90 transition-opacity active:scale-[0.98]">
+                                Approve and Execute
+                            </button>
+<button class="px-6 py-3 border border-outline-variant/50 text-on-surface/70 text-sm font-medium rounded hover:bg-surface-variant transition-colors">
+                                Modify Plan
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Bar & Footer Note -->
+<div class="p-6 border-t border-outline-variant/20 bg-surface-container-low">
+<div class="max-w-4xl mx-auto relative">
+<div class="flex items-center gap-4 bg-surface-container-lowest p-2 rounded-xl border border-outline-variant/20 focus-within:border-primary/50 transition-all shadow-lg group">
+<button class="p-2 text-on-surface/40 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-on-surface placeholder:text-on-surface/30 text-sm py-3" placeholder="Message Heimdall" type="text"/>
+<div class="flex items-center gap-1 pr-2">
+<button class="p-2 text-on-surface/40 hover:text-secondary transition-colors" title="Multi-send">
+<span class="material-symbols-outlined" data-icon="dynamic_feed">dynamic_feed</span>
+</button>
+<button class="p-2 text-on-surface/40 hover:text-tertiary transition-colors" title="Multi-model">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+</button>
+<button class="ml-2 bg-primary/20 text-primary hover:bg-primary hover:text-on-primary p-2 px-4 rounded font-bold text-xs uppercase tracking-widest transition-all active:scale-95">
+                                Send
+                            </button>
+</div>
+</div>
+<!-- Decorative Bloom -->
+<div class="absolute -bottom-4 left-1/2 -translate-x-1/2 w-[80%] h-1 bg-gradient-to-r from-transparent via-primary/20 to-transparent blur-md"></div>
+</div>
+<div class="text-center mt-3 flex flex-col gap-1">
+<p class="text-[9px] uppercase tracking-[0.1em] text-on-surface/40 font-bold">POWERED BY THREE ZPMs</p>
+</div>
+</div>
+</section>
+</main>
+</body></html>
